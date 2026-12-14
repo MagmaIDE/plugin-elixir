@@ -1,0 +1,3 @@
+# Tree-sitter grammar source for elixir
+repo = "https://github.com/elixir-lang/tree-sitter-elixir"
+rev = "cb32ccbe17c67037b09e31bf9beb22cdae6ed8e9"
