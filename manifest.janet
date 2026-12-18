@@ -11,7 +11,6 @@
    :entry "main.janet"
    :languages ["elixir"]
    :extensions {"elixir" ["ex" "exs"]}
-   :lsp {"elixir" {:markers ["mix.exs"] :single-file true}}
    :toolchain {:id "elixir.mix"
                :language "elixir"
                :detect ["mix.exs"]

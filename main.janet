@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "elixir" "treesitter")
-(semantic/register-provider "elixir" "lsp")
-
 (when-let [dir (dyn :magma/plugin-dir)]
   (dofile (string dir "/task_parser.janet")))
 
@@ -19,8 +17,6 @@
             (option/set-local "indent-width" width))})
 
 # ── Formatting ───────────────────────────────────────────────────────────────
-
-(formatter/register "elixir" {:command "mix" :args @["format" "-"]})
 
 # ── Test detection (ExUnit `test "..." do`) & run-gutter ─────────────────────
 
@@ -95,3 +91,5 @@
 (keymap/set "space c a" "elixir-toggle-test-file" :elixir-mode)
 (keymap/set "space c t" "elixir-run-test-at-cursor" :elixir-mode)
 (keymap/set "space c d" "elixir-mix-deps-get" :elixir-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
